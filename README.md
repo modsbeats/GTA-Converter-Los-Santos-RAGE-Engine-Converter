@@ -14,6 +14,11 @@ The project supports RAGE/GTA V resource formats through dedicated readers, writ
 
 > This project is independent and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
 
+<img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/f122ee6c-97b1-47e6-9aec-44886cdfbd26" />
+ "Kung Fu Panda" Converted PC to Xbox 360 (ydd to xdd). Model: https://www.gta5-mods.com/es/player/package-kung-fu-panda-add-on-ped-aallamy553
+
+
+
 ## Features
 
 - RSC7 container conversion
